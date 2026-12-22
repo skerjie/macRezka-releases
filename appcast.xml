@@ -1,0 +1,28 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>HDRezka</title>
+        <item>
+            <title>1.5.0</title>
+            <pubDate>Tue, 22 Dec 2026 18:24:44 +0100</pubDate>
+            <link>https://github.com/skerjie/macRezka-releases</link>
+            <sparkle:version>7</sparkle:version>
+            <sparkle:shortVersionString>1.5.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## HDRezka 1.5.0
+
+### Новое
+
+**Обновления**
+- Приложение теперь обновляется само: находит новую версию, показывает, что изменилось, скачивает, устанавливает и перезапускается. Страницу релиза открывать больше не нужно.
+- Проверить вручную можно в меню **HDRezka → Проверить обновления…** или в «Настройки → Обновления».
+- Там же включается «Скачивать и устанавливать автоматически»: обновления ставятся без вопросов.
+- Приложение можно установить через Homebrew.
+
+**Страница фильма**
+- Рейтинги IMDb и Кинопоиска можно нажать: откроется страница фильма на этом сайте.
+]]></description>
+            <enclosure url="https://github.com/skerjie/macRezka-releases/releases/download/v1.5.0/HDRezka-1.5.0.zip" length="8025473" type="application/octet-stream" sparkle:edSignature="VNMA+Fu67x7XyS2Y9r3squAuIlaxHqBzEYEGsgrcD41sxyKQAtRdnWFEabbR7LeM18/DgrSWaPwwwNuSMtm7CA=="/>
+        </item>
+    </channel>
+</rss>
