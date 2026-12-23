@@ -3,6 +3,20 @@
     <channel>
         <title>HDRezka</title>
         <item>
+            <title>1.5.1</title>
+            <pubDate>Wed, 23 Dec 2026 13:41:29 +0100</pubDate>
+            <link>https://github.com/skerjie/macRezka-releases</link>
+            <sparkle:version>8</sparkle:version>
+            <sparkle:shortVersionString>1.5.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## HDRezka 1.5.1
+
+### Что изменилось
+- Обновлены внутренние библиотеки приложения: сеть, видео и журнал. Новых функций и видимых изменений нет.
+]]></description>
+            <enclosure url="https://github.com/skerjie/macRezka-releases/releases/download/v1.5.1/HDRezka-1.5.1.zip" length="8003675" type="application/octet-stream" sparkle:edSignature="zy3KwoZ5cVo6E0c/YHuPtjQE07xBIEis8CuKSXnRoHxgPAk32ip9EOghEaXF/nGKG5KlYTb1tjN8cxillsj5BQ=="/>
+        </item>
+        <item>
             <title>1.5.0</title>
             <pubDate>Tue, 22 Dec 2026 18:24:44 +0100</pubDate>
             <link>https://github.com/skerjie/macRezka-releases</link>

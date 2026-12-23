@@ -1,6 +1,6 @@
 cask "hdrezka" do
-  version "1.5.0"
-  sha256 "408f66d9933655cec2b230389bdb4c73bae6877f0858ec26dea68cf79812641b"
+  version "1.5.1"
+  sha256 "32307fa753d340d73c745d675416c21c119add44e7685813d8042e22b9ef24eb"
 
   url "https://github.com/skerjie/macRezka-releases/releases/download/v#{version}/HDRezka-#{version}.zip"
   name "HDRezka"
